@@ -31,7 +31,7 @@ Requirements:
 
 Installation:
 
--Solder your UART to EEGS points according to the picture<br>
+-Solder your UART adapter to EEGS points according to the picture<br>
 -Run devblind and enable it (or enable it through webman).<br>
 -Go to devblind folder through Irisman or any other file manager, locate ps2emu folder and replace ps2_emu.self file.<br>
 -Optionally restart the system.<br>
