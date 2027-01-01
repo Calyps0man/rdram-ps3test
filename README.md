@@ -31,7 +31,11 @@ Requirements:
 
 Installation:
 
--Before doing anything, solder your UART adapter according to the picture.<br>
+-Before doing anything, solder your UART to syscon and enable SB log output.
+-Choose the correct command to enable SB UART, depending on your SYSCON version.
+Older SYSCONs, like 201GB = w 7202 02
+Newer SYSCONs, like 304GB = w 4202 02.<br>
+-Solder your UART to SB according to the picture<br>
 -Run devblind and enable it.<br>
 -Go to devblind folder through Irisman or any other file manager, locate ps2emu folder and replace ps2_emu.self file.<br>
 -Optionally restart the system.<br>
